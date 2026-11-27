@@ -26,6 +26,15 @@ f.addEventListener('change', validateDetails);
 validateDetails();
 whatsapp.disabled = !hasWhatsApp;
 calling.disabled = !hasCalling;
+if (hasCalling) calling.textContent = 'Call ' + contact.calling;
+if (/^\+[1-9][0-9]{7,14}$/.test(contact.alternateCalling || '')) {
+  const alternateCalling = document.createElement('a');
+  alternateCalling.id = 'call-sales-alternate';
+  alternateCalling.className = 'btn outline';
+  alternateCalling.href = 'tel:' + contact.alternateCalling;
+  alternateCalling.textContent = 'Call ' + contact.alternateCalling;
+  calling.insertAdjacentElement('afterend', alternateCalling);
+}
 document.getElementById('contact-status').textContent = hasWhatsApp && hasCalling
   ? 'Send your prepared enquiry on WhatsApp, or call sales separately.'
   : hasCalling ? 'Call sales for assistance. WhatsApp enquiries will be available soon; you can prepare, copy and save your enquiry.'
