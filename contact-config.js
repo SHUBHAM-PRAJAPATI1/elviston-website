@@ -1,3 +1,3 @@
-// Keep both destinations empty until the owner explicitly confirms them.
+// Calling confirmed by the owner. WhatsApp awaits a separate Business number.
 // Use international digits for WhatsApp and a leading + for the calling number.
-window.ELVISTON_CONTACT = Object.freeze({ whatsapp: '', calling: '' });
+window.ELVISTON_CONTACT = Object.freeze({ whatsapp: '', calling: '+917004020840' });

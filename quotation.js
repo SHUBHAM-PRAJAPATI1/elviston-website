@@ -28,6 +28,7 @@ whatsapp.disabled = !hasWhatsApp;
 calling.disabled = !hasCalling;
 document.getElementById('contact-status').textContent = hasWhatsApp && hasCalling
   ? 'Send your prepared enquiry on WhatsApp, or call sales separately.'
+  : hasCalling ? 'Call sales for assistance. WhatsApp enquiries will be available soon; you can prepare, copy and save your enquiry.'
   : 'Contact routing is temporarily unavailable. You can prepare, copy and save your enquiry.';
 whatsapp.addEventListener('click', () => {
   validateDetails();

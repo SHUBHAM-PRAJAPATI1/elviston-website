@@ -4,7 +4,7 @@ The original collection prices and bulk tiers remain unchanged. Pune MOQ is 10; 
 
 The form prepares a message locally. It does not store enquiries, accept payments, or confirm orders. The customer must press Send in WhatsApp.
 
-Contact destinations are deliberately empty in `contact-config.js` pending explicit owner confirmation. Set `whatsapp` to international digits and `calling` to the international number with a leading plus only after confirmation. Empty or malformed destinations keep their respective buttons disabled.
+The owner confirmed +91 7004020840 for calling. WhatsApp remains empty in `contact-config.js` pending a separate Business number. Set `whatsapp` to international digits only after confirmation. Empty or malformed destinations keep their respective buttons disabled.
 
 Both catalogue links match the existing repository PDF filenames.
 
