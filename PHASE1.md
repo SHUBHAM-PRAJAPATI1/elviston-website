@@ -4,7 +4,7 @@ The original collection prices and bulk tiers remain unchanged. Pune MOQ is 10; 
 
 The form prepares a message locally. It does not store enquiries, accept payments, or confirm orders. The customer must press Send in WhatsApp.
 
-The owner confirmed +91 7004020840 and +91 7666966514 for calling. Both are shown as separate calling options. WhatsApp remains empty in `contact-config.js` pending a separate Business number. Set `whatsapp` to international digits only after confirmation. Empty or malformed destinations keep their respective buttons disabled.
+The owner confirmed +91 7004020840 for WhatsApp for now, to be replaced when a Business number is ready. Calling options remain +91 7004020840 and +91 7666966514. Contact destinations are set in `contact-config.js`; WhatsApp uses international digits without a plus. Empty or malformed destinations keep their respective buttons disabled.
 
 Both catalogue links match the existing repository PDF filenames.
 
