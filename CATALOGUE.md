@@ -17,3 +17,9 @@ Install development dependencies with npm install. Run npm test (Microsoft Edge 
 Validated in headless Edge: calculations and invalid quantities, search/category/budget filtering and no-results reset, separate variants, quantity changes/removal, packaging/wrapping subtotal, form validation, literal user input, quote text, WhatsApp URL encoding and destination, stale preview hiding, corporate rate boundaries/MOQ/form and existing contacts, mobile navigation, and absence of horizontal overflow at 320/375/768/1024/1440px. Desktop/mobile screenshots visually inspected.
 
 No GitHub Pages site is enabled and no GitHub Actions workflow runs were present during implementation. No production deployment has been verified. External hosting, if any, must be checked separately.
+
+## Existing imagery reused
+
+The catalogue SVG drawings have been removed. Eight PNG product-detail crops in assets/products/ come from the original embedded Essential, Premium and Executive hamper visuals. Source imagery is unchanged: cropping only, with no generation, retouching, recolouring or resampling. Original logo, hero and complete hamper visuals in index.html remain untouched. These existing visuals are illustrative concepts, not verified photographs of stocked products. Captions and alt text make that clear; pictured finishes are not promised for every variant.
+
+Supplier product listings were researched, but their exact product matches and reuse rights have not been confirmed. No third-party supplier photo or newly generated image is included in this update.

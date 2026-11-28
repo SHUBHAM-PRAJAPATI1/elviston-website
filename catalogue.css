@@ -13,9 +13,9 @@
 .gift-layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start}
 .gift-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .gift-card{border:1px solid var(--line);background:#fffdf8;display:flex;flex-direction:column;overflow:hidden}
-.gift-art{height:160px;background:radial-gradient(ellipse at 50% 95%,#c7a46a45,transparent 65%),#eee8da;display:grid;place-content:center;position:relative}
-.gift-art svg{width:100px;height:115px;filter:drop-shadow(6px 12px 7px #123a2d20)}
-.gift-art small{position:absolute;bottom:8px;left:12px;font-size:9px;letter-spacing:1px;color:#657269}
+.gift-art{height:260px;background:#f0e9dc;display:flex;align-items:center;justify-content:center;position:relative;padding:18px 18px 32px;overflow:hidden}
+.gift-art img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.gift-art small{position:absolute;bottom:8px;left:12px;font-size:8px;letter-spacing:.7px;color:#526153}
 .gift-card-body{padding:20px;display:flex;flex:1;flex-direction:column}
 .gift-card h3{font:normal 27px/1.12 var(--serif);margin:8px 0}
 .gift-card p{font-size:12px;color:var(--muted);margin:0 0 12px}
@@ -47,5 +47,5 @@
 @media(min-width:1100px){.gift-builder{position:sticky;top:104px}}
 @media(max-width:1099px){.navlinks{gap:12px;font-size:12px}.gift-layout{grid-template-columns:minmax(0,1fr) 310px}}
 @media(max-width:800px){.gift-layout,.gift-intro{grid-template-columns:1fr}.gift-toolbar{grid-template-columns:1fr 1fr}.gift-search{grid-column:1/-1}.gift-shop{padding:45px 0}.gift-builder{padding:22px}.gift-intro{gap:8px}}
-@media(max-width:420px){.gift-grid{grid-template-columns:1fr}.gift-art{height:180px}.gift-toolbar{grid-template-columns:1fr}.gift-search{grid-column:auto}}
+@media(max-width:420px){.gift-grid{grid-template-columns:1fr}.gift-art{height:280px}.gift-toolbar{grid-template-columns:1fr}.gift-search{grid-column:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
