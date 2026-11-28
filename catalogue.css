@@ -1,0 +1,51 @@
+/* Individual gifting: scoped to preserve the corporate experience. */
+.gift-shop{padding:72px 0;background:var(--ivory);scroll-margin-top:90px}
+.gift-shop h2{font:normal clamp(36px,5vw,58px)/1.08 var(--serif);margin:12px 0 20px}
+.gift-intro{display:grid;gap:24px;grid-template-columns:1fr 1fr;align-items:center;margin-bottom:28px}
+.gift-intro p{max-width:500px;color:var(--muted)}
+.gift-note{padding:16px 20px;border-left:3px solid var(--gold);background:#f1eadb;font-size:13px}
+.gift-toolbar{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;margin:24px 0 14px}
+.gift-shop label{display:block;font-size:12px;font-weight:600;margin-bottom:6px}
+.gift-shop input,.gift-shop select,.gift-shop textarea{min-height:46px;background:#fffdf8}
+.gift-categories{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.gift-categories button{padding:10px 15px;background:transparent;border:1px solid var(--line);border-radius:24px;color:var(--forest);min-height:44px}
+.gift-categories button[aria-pressed=true]{background:var(--forest);color:var(--ivory);border-color:var(--forest)}
+.gift-layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start}
+.gift-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.gift-card{border:1px solid var(--line);background:#fffdf8;display:flex;flex-direction:column;overflow:hidden}
+.gift-art{height:160px;background:radial-gradient(ellipse at 50% 95%,#c7a46a45,transparent 65%),#eee8da;display:grid;place-content:center;position:relative}
+.gift-art svg{width:100px;height:115px;filter:drop-shadow(6px 12px 7px #123a2d20)}
+.gift-art small{position:absolute;bottom:8px;left:12px;font-size:9px;letter-spacing:1px;color:#657269}
+.gift-card-body{padding:20px;display:flex;flex:1;flex-direction:column}
+.gift-card h3{font:normal 27px/1.12 var(--serif);margin:8px 0}
+.gift-card p{font-size:12px;color:var(--muted);margin:0 0 12px}
+.gift-card .gift-category{font-size:10px;text-transform:uppercase;letter-spacing:1.4px;color:#806033}
+.gift-card select{margin-bottom:12px}
+.gift-card .btn{width:100%;margin-top:auto}
+.gift-price{font-weight:600;margin:0 0 12px}
+.gift-price small{font-size:11px;font-weight:400}
+.gift-builder{background:#f0ebdf;border:1px solid #d8ccb6;padding:24px;scroll-margin-top:100px}
+.gift-builder h3{font:normal 32px/1.1 var(--serif);margin:8px 0 12px}
+.gift-builder .field{margin-top:16px}
+.gift-lines{list-style:none;padding:0;margin:18px 0}
+.gift-lines li{border-bottom:1px solid #d6cebc;padding:12px 0;font-size:13px}
+.gift-line-controls{display:flex;gap:8px;align-items:center;margin-top:8px}
+.gift-line-controls button{min-width:42px;min-height:42px;border:1px solid #b8b6a7;background:var(--ivory);color:var(--forest)}
+.gift-line-controls .gift-remove{margin-left:auto;border:0;text-decoration:underline;background:transparent;font-size:11px}
+.gift-check{display:flex!important;align-items:flex-start;gap:9px;margin-top:18px}
+.gift-check input{width:18px;min-height:18px;flex-shrink:0;margin-top:3px}
+.gift-total{border-top:1px solid #bcb39f;margin-top:20px;padding-top:18px}
+.gift-total strong{display:block;font:normal 38px var(--serif)}
+.gift-total p,.gift-builder>p{font-size:12px;color:#526153}
+.gift-builder .btn{width:100%;margin-top:10px}
+.gift-shop button:disabled{opacity:.5;cursor:not-allowed;transform:none}
+.gift-result{margin-top:20px;border-top:1px solid var(--line);padding-top:20px}
+.gift-result textarea{min-height:260px;font-size:12px}
+.gift-status{font-size:13px;min-height:24px}
+.gift-empty{grid-column:1/-1;padding:28px;border:1px dashed var(--gold)}
+.gift-jump{display:inline-flex;gap:8px;align-items:center;font-size:13px;border-bottom:1px solid var(--gold);padding:8px 0}
+@media(min-width:1100px){.gift-builder{position:sticky;top:104px}}
+@media(max-width:1099px){.navlinks{gap:12px;font-size:12px}.gift-layout{grid-template-columns:minmax(0,1fr) 310px}}
+@media(max-width:800px){.gift-layout,.gift-intro{grid-template-columns:1fr}.gift-toolbar{grid-template-columns:1fr 1fr}.gift-search{grid-column:1/-1}.gift-shop{padding:45px 0}.gift-builder{padding:22px}.gift-intro{gap:8px}}
+@media(max-width:420px){.gift-grid{grid-template-columns:1fr}.gift-art{height:180px}.gift-toolbar{grid-template-columns:1fr}.gift-search{grid-column:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
