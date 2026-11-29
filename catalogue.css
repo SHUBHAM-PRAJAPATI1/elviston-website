@@ -13,8 +13,8 @@
 .gift-layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start}
 .gift-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .gift-card{border:1px solid var(--line);background:#fffdf8;display:flex;flex-direction:column;overflow:hidden}
-.gift-art{height:260px;background:#f0e9dc;display:flex;align-items:center;justify-content:center;position:relative;padding:18px 18px 32px;overflow:hidden}
-.gift-art img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.gift-art{background:#f5f0e6;position:relative;overflow:hidden}
+.gift-photo{height:285px;display:flex;align-items:center;justify-content:center;padding:20px 24px 6px;background:radial-gradient(ellipse at 50% 90%,#d8c6a633,transparent 60%),#f5f0e6}.gift-photo img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 9px 7px #123a2d12)}.gift-image-caption{min-height:66px;padding:10px 14px 14px;font-size:10px;line-height:1.5;color:#526153}.gift-image-caption span,.gift-image-caption a{display:block}.gift-image-caption a{text-decoration:underline;text-underline-offset:3px;font-size:9px;margin-top:3px}
 .gift-art small{position:absolute;bottom:8px;left:12px;font-size:8px;letter-spacing:.7px;color:#526153}
 .gift-card-body{padding:20px;display:flex;flex:1;flex-direction:column}
 .gift-card h3{font:normal 27px/1.12 var(--serif);margin:8px 0}
@@ -47,5 +47,5 @@
 @media(min-width:1100px){.gift-builder{position:sticky;top:104px}}
 @media(max-width:1099px){.navlinks{gap:12px;font-size:12px}.gift-layout{grid-template-columns:minmax(0,1fr) 310px}}
 @media(max-width:800px){.gift-layout,.gift-intro{grid-template-columns:1fr}.gift-toolbar{grid-template-columns:1fr 1fr}.gift-search{grid-column:1/-1}.gift-shop{padding:45px 0}.gift-builder{padding:22px}.gift-intro{gap:8px}}
-@media(max-width:420px){.gift-grid{grid-template-columns:1fr}.gift-art{height:280px}.gift-toolbar{grid-template-columns:1fr}.gift-search{grid-column:auto}}
+@media(max-width:420px){.gift-grid{grid-template-columns:1fr}.gift-photo{height:285px}.gift-toolbar{grid-template-columns:1fr}.gift-search{grid-column:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}

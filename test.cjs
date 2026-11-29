@@ -8,11 +8,16 @@ assert.equal(totals([{id:'mug',variant:0,qty:2},{id:'diary',variant:1,qty:1}],1,
 assert.equal(totals([],0,false).total,0);
 for(const qty of [0,-1,1.5,100,NaN])assert.throws(()=>totals([{id:'mug',variant:0,qty}],0,false));
 assert.throws(()=>totals([{id:'mug',variant:5,qty:1}],0,false));
-const server=http.createServer((req,res)=>{const name=decodeURIComponent(req.url.split('?')[0]);const file=path.join(__dirname,name==='/'?'index.html':name);if(!file.startsWith(__dirname)){res.writeHead(403).end();return;}fs.readFile(file,(e,data)=>{if(e){res.writeHead(404).end();return;}res.setHeader('Content-Type',file.endsWith('.js')?'text/javascript':file.endsWith('.css')?'text/css':'text/html');res.end(data);});});
+const server=http.createServer((req,res)=>{const name=decodeURIComponent(req.url.split('?')[0]);const file=path.join(__dirname,name==='/'?'index.html':name);if(!file.startsWith(__dirname)){res.writeHead(403).end();return;}fs.readFile(file,(e,data)=>{if(e){res.writeHead(404).end();return;}res.setHeader('Content-Type',file.endsWith('.js')?'text/javascript':file.endsWith('.css')?'text/css':file.endsWith('.png')?'image/png':'text/html');res.end(data);});});
 (async()=>{await new Promise(r=>server.listen(8765,'127.0.0.1',r));const browser=await chromium.launch({channel:process.env.BROWSER_CHANNEL||'msedge',headless:true});try{
 const page=await browser.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
 await page.goto('http://127.0.0.1:8765');
-assert.equal(await page.locator('.gift-card').count(),8);
+assert.equal(await page.locator('.gift-card').count(),9);
+await page.locator('#gift-grid').scrollIntoViewIfNeeded();
+await page.locator('#variant-diary').selectOption('1');assert.match(await page.locator('#image-diary img').getAttribute('src'),/diary-cork/);
+await page.locator('#variant-pen').selectOption('1');assert.match(await page.locator('#image-pen img').getAttribute('src'),/\/pen.png/);
+await page.locator('#variant-bottle').selectOption('1');assert.match(await page.locator('#image-bottle').innerText(),/photo pending/);
+for(const img of await page.locator('#gift-grid img').all()){await img.scrollIntoViewIfNeeded();await img.evaluate(el=>el.decode());assert.ok(await img.evaluate(el=>el.naturalWidth>0));}
 await page.locator('#gift-search').fill('plantable');assert.equal(await page.locator('.gift-card').count(),2);
 await page.locator('#gift-search').fill('nothing matches');assert.equal(await page.locator('.gift-card').count(),0);await page.locator('#gift-reset').click();
 await page.getByRole('button',{name:'Stationery',exact:true}).click();assert.equal(await page.locator('.gift-card').count(),2);

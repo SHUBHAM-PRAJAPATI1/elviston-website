@@ -1,6 +1,6 @@
 # Individual gifting catalogue
 
-The static website adds eight proposed individual gift concepts and sixteen variants, category/search/budget filters, sorting, and a custom selection builder. All new prices, variants and availability are unverified planning estimates, maintained in catalogue.js. No supplier pricing validation has been performed.
+The static website adds nine proposed individual gift concepts and eighteen variants, category/search/budget filters, sorting, and a custom selection builder. All new prices, variants and availability are unverified planning estimates, maintained in catalogue.js. No supplier pricing validation has been performed.
 
 The original signature hampers (₹799 / ₹1,299 / ₹1,799), corporate price tiers, minimum quantities, contact configuration and PDF files are preserved.
 
@@ -18,8 +18,7 @@ Validated in headless Edge: calculations and invalid quantities, search/category
 
 No GitHub Pages site is enabled and no GitHub Actions workflow runs were present during implementation. No production deployment has been verified. External hosting, if any, must be checked separately.
 
-## Existing imagery reused
 
-The catalogue SVG drawings have been removed. Eight PNG product-detail crops in assets/products/ come from the original embedded Essential, Premium and Executive hamper visuals. Source imagery is unchanged: cropping only, with no generation, retouching, recolouring or resampling. Original logo, hero and complete hamper visuals in index.html remain untouched. These existing visuals are illustrative concepts, not verified photographs of stocked products. Captions and alt text make that clear; pictured finishes are not promised for every variant.
+## Product imagery
 
-Supplier product listings were researched, but their exact product matches and reuse rights have not been confirmed. No third-party supplier photo or newly generated image is included in this update.
+Thirteen transparent PNG product references cover all nine catalogue products, including chocolates. Supplier and existing-hamper sources, editing limitations, and variant-photo coverage are documented in IMAGE-SOURCES.md. Original full hamper, logo and hero images are unchanged. Image load/decoding and diary, pen and bottle variant-image behavior are included in the browser checks.
