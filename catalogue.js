@@ -3,18 +3,18 @@
 (function () {
 'use strict';
 const products = [
- {"id":"new-keychain-metal","name":"Black & chrome keychain","category":"Accessories","description":"Glossy black face with polished metal ring.","art":"key","variants":[["Black & chrome",49]],"photo":"black-keychain.png"},
- {"id":"new-keychain-wood","name":"Natural wood keychain","category":"Accessories","description":"Natural wood finish with a metal ring.","art":"key","variants":[["Wood finish",49]],"photo":"wood-keychain.png"},
- {"id":"new-pen-black-gold","name":"Black & gold signature pen","category":"Stationery","description":"Glossy black finish with gold-tone detailing.","art":"pen","variants":[["Black & gold",149]],"photo":"gold-black-pen.png"},
- {"id":"new-pen-black-chrome","name":"Black & chrome pen","category":"Stationery","description":"Sleek black barrel with chrome accents.","art":"pen","variants":[["Black & chrome",129]],"photo":"chrome-black-pen.png"},
- {"id":"new-pen-silver","name":"Silver-finish pen","category":"Stationery","description":"Slim silver-tone finish.","art":"pen","variants":[["Silver finish",99]],"photo":"silver-pen.png"},
- {"id":"new-pen-silver-gold","name":"Silver & gold pen","category":"Stationery","description":"Brushed silver look with gold-tone clip.","art":"pen","variants":[["Silver & gold",109]],"photo":"gold-silver-pen.png"},
- {"id":"new-pen-bamboo","name":"Bamboo-finish pen","category":"Stationery","description":"Wood-grain finish and silver-tone details.","art":"pen","variants":[["Bamboo finish",99]],"photo":"bamboo-pen.png"},
- {"id":"new-diary-tan","name":"Tan leather-finish diary","category":"Stationery","description":"Wrap-front design with a metal clasp. Premium collection option.","art":"book","variants":[["Tan finish",299]],"photo":"tan-flap-diary.png"},
- {"id":"new-diary-magnetic","name":"Black magnetic-closure diary","category":"Stationery","description":"Black cover with diagonal contrast panel and metallic closure. Premium collection option.","art":"book","variants":[["Black magnetic closure",299]],"photo":"black-magnetic-reference.png","reference":true},
- {"id":"new-diary-elastic","name":"Classic black diary","category":"Stationery","description":"Simple black cover and elastic closure. Premium collection option.","art":"book","variants":[["Black elastic closure",199]],"photo":"black-elastic-reference.png","reference":true},
- {"id":"new-diary-brown","name":"Classic brown leather-finish diary","category":"Stationery","description":"Brown stitched cover. Premium collection option.","art":"book","variants":[["Brown finish",199]],"photo":"brown-classic-reference.png","reference":true},
- {"id":"new-diary-pocket","name":"Executive pocket diary","category":"Stationery","description":"Textured brown cover with front pocket detail. Executive collection option.","art":"book","variants":[["Pocket finish",399]],"photo":"pocket-diary-reference.png","reference":true},
+ {"id":"new-keychain-metal","name":"Black & chrome keychain","category":"Accessories","description":"Glossy black face with polished metal ring.","art":"key","variants":[["Black & chrome",49]],"photo":"black-keychain.webp"},
+ {"id":"new-keychain-wood","name":"Natural wood keychain","category":"Accessories","description":"Natural wood finish with a metal ring.","art":"key","variants":[["Wood finish",49]],"photo":"wood-keychain.webp"},
+ {"id":"new-pen-black-gold","name":"Black & gold signature pen","category":"Stationery","description":"Glossy black finish with gold-tone detailing.","art":"pen","variants":[["Black & gold",149]],"photo":"gold-black-pen.webp"},
+ {"id":"new-pen-black-chrome","name":"Black & chrome pen","category":"Stationery","description":"Sleek black barrel with chrome accents.","art":"pen","variants":[["Black & chrome",129]],"photo":"chrome-black-pen.webp"},
+ {"id":"new-pen-silver","name":"Silver-finish pen","category":"Stationery","description":"Slim silver-tone finish.","art":"pen","variants":[["Silver finish",99]],"photo":"silver-pen.webp"},
+ {"id":"new-pen-silver-gold","name":"Silver & gold pen","category":"Stationery","description":"Brushed silver look with gold-tone clip.","art":"pen","variants":[["Silver & gold",109]],"photo":"gold-silver-pen.webp"},
+ {"id":"new-pen-bamboo","name":"Bamboo-finish pen","category":"Stationery","description":"Wood-grain finish and silver-tone details.","art":"pen","variants":[["Bamboo finish",99]],"photo":"bamboo-pen.webp"},
+ {"id":"new-diary-tan","name":"Tan leather-finish diary","category":"Stationery","description":"Wrap-front design with a metal clasp. Premium collection option.","art":"book","variants":[["Tan finish",299]],"photo":"tan-flap-diary.webp"},
+ {"id":"new-diary-magnetic","name":"Black magnetic-closure diary","category":"Stationery","description":"Black cover with diagonal contrast panel and metallic closure. Premium collection option.","art":"book","variants":[["Black magnetic closure",299]],"photo":"black-magnetic-reference.webp","reference":true},
+ {"id":"new-diary-elastic","name":"Classic black diary","category":"Stationery","description":"Simple black cover and elastic closure. Premium collection option.","art":"book","variants":[["Black elastic closure",199]],"photo":"black-elastic-reference.webp","reference":true},
+ {"id":"new-diary-brown","name":"Classic brown leather-finish diary","category":"Stationery","description":"Brown stitched cover. Premium collection option.","art":"book","variants":[["Brown finish",199]],"photo":"brown-classic-reference.webp","reference":true},
+ {"id":"new-diary-pocket","name":"Executive pocket diary","category":"Stationery","description":"Textured brown cover with front pocket detail. Executive collection option.","art":"book","variants":[["Pocket finish",399]],"photo":"pocket-diary-reference.webp","reference":true},
  {id:'mug',name:'The everyday cup',category:'Drinkware',description:'A considered companion for slow mornings.',art:'cup',variants:[['Cork sleeve · 450 ml',249],['Bamboo-finish tumbler · 500 ml',449]]},
  {id:'bottle',name:'Carry a little calm',category:'Drinkware',description:'Bamboo-finish steel bottle for daily rituals.',art:'bottle',variants:[['Natural finish · 500 ml',399],['Dark finish · 500 ml',429]]},
  {id:'diary',name:'Room for ideas',category:'Stationery',description:'A fresh page for plans, thoughts and possibilities.',art:'book',variants:[['Classic black · A5',199],['Black & cork · A5',299]]},
@@ -76,12 +76,12 @@ const imagery = {
  chocolate:[['chocolate','Four-piece chocolate reference','#collections','Elviston hamper concept'],['chocolate','Four pieces shown; eight-piece pack quoted separately','#collections','Elviston hamper concept']]
 };
 function newImage(file,label,reference=false){
- return '<div class="gift-photo" style="position:relative;background:linear-gradient(145deg,#f4eee4,#e4d4bd);"><span style="display:block;position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:12px;color:#665c50;font-size:13px">Product photo being updated</span><img src="assets/new-collection/'+file+'" alt="'+label+'" loading="lazy" decoding="async" style="position:relative;width:100%;height:100%;object-fit:contain" onerror="this.style.display=\'none\'"></div><div class="gift-image-caption"><span>'+(reference?'Original supplier reference':'Presentation concept based on product reference')+'</span></div>';
+ return '<div class="gift-photo" style="position:relative;background:linear-gradient(145deg,#f4eee4,#e4d4bd);"><img src="assets/new-collection/'+file+'" alt="'+label+'" loading="lazy" decoding="async" style="position:relative;width:100%;height:100%;object-fit:contain"></div><div class="gift-image-caption"><span>'+(reference?'Original supplier reference':'Presentation concept based on product reference')+'</span></div>';
 }
 function imageMarkup(p,index){
  if(p.photo)return newImage(p.photo,p.name,p.reference);
- if(p.id==='mug'&&index===1)return newImage('bamboo-tumbler.png','Bamboo-finish tumbler');
- if(p.id==='pen'&&index===1)return newImage('bamboo-pen.png','Bamboo-finish pen');
+ if(p.id==='mug'&&index===1)return newImage('bamboo-tumbler.webp','Bamboo-finish tumbler');
+ if(p.id==='pen'&&index===1)return newImage('bamboo-pen.webp','Bamboo-finish pen');
  const [file,label,url,source]=imagery[p.id][index];
  return `<div class="gift-photo"><img src="assets/cutouts/${file}.png" alt="${label} — illustrative product reference" loading="lazy" decoding="async"></div><div class="gift-image-caption"><span>${label}</span><a href="${url}" ${url.startsWith('https:')?'target="_blank" rel="noopener noreferrer"':''}>Image source: ${source} ↗</a></div>`;
 }
@@ -162,13 +162,13 @@ function addNewCollections(){
  if(!group)return;
  const title=document.querySelector('#collections .sectionhead p');if(title)title.textContent='Explore our original collections and new ready-to-gift variants. Choose a collection or build a custom box within your budget.';
  const variants=[
- {name:'Premium · Noir',tier:'Premium',price:1299,photo:'black-premium.png',items:['Black clasp diary, grey pen and keychain','Chocolates and plantable seed insert','Company greeting card and Elviston thank-you card','Premium packaging'],choices:'Diary choices: tan leather-finish, black magnetic, classic black or classic brown; fit and substitution confirmed before production.'},
- {name:'Executive · Bamboo',tier:'Executive',price:1799,photo:'bamboo-executive.png',items:['Bamboo-finish diary, pen, keychain and travel tumbler','Mini seed-growing kit and premium chocolates','Company greeting card and Elviston thank-you card','Premium rigid gift packaging'],choices:'Executive diary option: textured pocket diary, subject to fit and quote.'},
- {name:'Executive · Terracotta',tier:'Executive',price:1799,photo:'terracotta-executive.png',items:['Brown pocket-detail diary, matching pen and temperature-display bottle','Premium chocolates and mini seed-growing kit','Company greeting card and Elviston thank-you card','Premium rigid gift packaging'],choices:'Executive diary option: textured pocket diary, subject to fit and quote.'}
+ {name:'Premium · Noir',tier:'Premium',price:1299,photo:'black-premium.webp',items:['Black clasp diary, grey pen and keychain','Chocolates and plantable seed insert','Company greeting card and Elviston thank-you card','Premium packaging'],choices:'Diary choices: tan leather-finish, black magnetic, classic black or classic brown; fit and substitution confirmed before production.'},
+ {name:'Executive · Bamboo',tier:'Executive',price:1799,photo:'bamboo-executive.webp',items:['Bamboo-finish diary, pen, keychain and travel tumbler','Mini seed-growing kit and premium chocolates','Company greeting card and Elviston thank-you card','Premium rigid gift packaging'],choices:'Executive diary option: textured pocket diary, subject to fit and quote.'},
+ {name:'Executive · Terracotta',tier:'Executive',price:1799,photo:'terracotta-executive.webp',items:['Brown pocket-detail diary, matching pen and temperature-display bottle','Premium chocolates and mini seed-growing kit','Company greeting card and Elviston thank-you card','Premium rigid gift packaging'],choices:'Executive diary option: textured pocket diary, subject to fit and quote.'}
  ];
  variants.forEach(v=>{
   const article=document.createElement('article');article.className='collection';
-  article.innerHTML=newImage(v.photo,v.name)+'<div class="product-body"><div class="product-title"><h3>'+v.name+'</h3><div class="price">'+money(v.price)+'<small>per box · standard tier rate</small></div></div><ul class="items">'+v.items.map(x=>'<li>'+x+'</li>').join('')+'</ul><p>'+v.choices+'</p><p class="fine">Presentation concept; extras, tray layout and exact packaging confirmed by sample.</p>'+(v.tier==='Executive'&&v.photo==='terracotta-executive.png'?'<details><summary>Temperature-display detail</summary>'+newImage('temperature-cap.png','Temperature-display cap close-up; illustrative display')+'</details>':'')+'<button type="button" class="btn outline new-variant-enquire">Enquire about this box →</button></div>';
+  article.innerHTML=newImage(v.photo,v.name)+'<div class="product-body"><div class="product-title"><h3>'+v.name+'</h3><div class="price">'+money(v.price)+'<small>per box · standard tier rate</small></div></div><ul class="items">'+v.items.map(x=>'<li>'+x+'</li>').join('')+'</ul><p>'+v.choices+'</p><p class="fine">Presentation concept; extras, tray layout and exact packaging confirmed by sample.</p>'+(v.tier==='Executive'&&v.photo==='terracotta-executive.webp'?'<details><summary>Temperature-display detail</summary>'+newImage('temperature-cap.webp','Temperature-display cap close-up; illustrative display')+'</details>':'')+'<button type="button" class="btn outline new-variant-enquire">Enquire about this box →</button></div>';
   article.querySelector('button').addEventListener('click',()=>{
    const box=document.getElementById('box'),notes=document.getElementById('notes');
    if(box&&notes){box.value=v.tier;const line='Requested variant: '+v.name;notes.value=[notes.value.trim(),line].filter(Boolean).join('\n');box.dispatchEvent(new Event('change',{bubbles:true}));document.getElementById('enquire').scrollIntoView({behavior:'smooth'});}
@@ -176,10 +176,10 @@ function addNewCollections(){
  });
  const extra=document.createElement('section');extra.className='section';extra.id='additional-products';extra.innerHTML='<div class="wrap"><div class="sectionhead"><div><div class="kicker">Explore more gifting essentials</div><h2>Individual products on request.</h2></div><p>These designs are available for quotation. Standalone prices and minimum quantities are not yet finalized.</p></div><div class="gift-grid"></div></div>';
  const extraItems=[
- ['Bamboo-finish diary','bamboo-diary.png'],
- ['Black clasp diary','black-clasp-diary.png'],
- ['Terracotta temperature-display bottle','temperature-bottle.png','temperature-cap.png'],
- ['Bamboo travel tumbler','bamboo-tumbler.png'],
+ ['Bamboo-finish diary','bamboo-diary.webp'],
+ ['Black clasp diary','black-clasp-diary.webp'],
+ ['Terracotta temperature-display bottle','temperature-bottle.webp','temperature-cap.webp'],
+ ['Bamboo travel tumbler','bamboo-tumbler.webp'],
  ];
  extraItems.forEach(([name,photo,detail])=>{
   const card=document.createElement('article');card.className='gift-card';
