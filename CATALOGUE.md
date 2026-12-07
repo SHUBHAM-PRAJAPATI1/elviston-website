@@ -7,6 +7,6 @@ Categories:
 - Gift sets: diary, pen & keychain sets; diary, pen & flask sets; diary & pen sets.
 - Individual items: diaries, pens, keychains, drinkware, desk, chocolates, cards & plantables. These also feed the "Create your own box" item list.
 
-Volume discounts (collections table in `index.html` and the custom-box estimate): 25–49 boxes 5%, 50–99 boxes 8%, 100–249 boxes 12%, 250+ tailored.
+Volume discounts (collections table in `index.html` and the custom-box estimate): 25–49 boxes 3%, 50–99 boxes 5%, 100–249 boxes 8%, 250+ tailored.
 
 Christmas 2026: orders by 10 December, delivery 22–23 December.
