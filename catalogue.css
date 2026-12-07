@@ -49,3 +49,19 @@
 @media(max-width:800px){.gift-layout,.gift-intro{grid-template-columns:1fr}.gift-toolbar{grid-template-columns:1fr 1fr}.gift-search{grid-column:1/-1}.gift-shop{padding:45px 0}.gift-builder{padding:22px}.gift-intro{gap:8px}}
 @media(max-width:420px){.gift-grid{grid-template-columns:1fr}.gift-photo{height:285px}.gift-toolbar{grid-template-columns:1fr}.gift-search{grid-column:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+/* Grouped categories and custom-box item list (Dec 2026) */
+.gift-categories{display:flex;flex-direction:column;gap:10px}
+.gift-cat-group{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.gift-cat-label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted,#657269);min-width:118px;font-weight:700}
+.gift-categories button small{opacity:.75;font-weight:400;margin-left:4px}
+.gift-picker{border:1px solid var(--line,#ded8c8);border-radius:12px;background:#fff;margin:12px 0 4px;max-height:340px;overflow:auto}
+.gift-pick-group{border-bottom:1px solid var(--line,#ded8c8)}
+.gift-pick-group:last-child{border-bottom:0}
+.gift-pick-group summary{cursor:pointer;padding:10px 14px;font-weight:700;color:var(--forest,#123a2d)}
+.gift-pick-group ul{list-style:none;margin:0;padding:0 10px 10px}
+.gift-pick-group li{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;padding:6px 4px;border-top:1px dashed #eee5d6;font-size:14px}
+.gift-pick-group li b{font-weight:600;white-space:nowrap}
+.gift-pick-add{width:30px;height:30px;border-radius:50%;border:1px solid var(--forest,#123a2d);background:var(--forest,#123a2d);color:#fff;font-size:18px;line-height:1;cursor:pointer}
+.gift-pick-add:hover{background:var(--gold,#c7a46a);border-color:var(--gold,#c7a46a)}
+@media (max-width:600px){.gift-cat-label{min-width:100%}}
